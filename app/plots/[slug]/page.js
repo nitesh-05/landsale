@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { prisma } from '@/lib/db';
+import { prisma } from '@/lib/prisma';
 import { site, inr, imgs } from '@/lib/site';
 import { sendInquiry } from './actions';
 

@@ -1,6 +1,6 @@
 'use server';
 import { redirect } from 'next/navigation';
-import { prisma } from '@/lib/db';
+import { prisma } from '@/lib/prisma';
 
 export async function sendInquiry(plotId, slug, fd) {
   const name = String(fd.get('name') || '').trim().slice(0, 100);

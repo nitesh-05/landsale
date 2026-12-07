@@ -1,4 +1,4 @@
-import { prisma } from '@/lib/db';
+import { prisma } from '@/lib/prisma';
 import { site } from '@/lib/site';
 export const dynamic = 'force-dynamic';
 export default async function sitemap() {
