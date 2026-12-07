@@ -1,10 +1,14 @@
+
 generator client {
   provider = "prisma-client-js"
 }
+
 datasource db {
-  provider = "sqlite"
-  url      = env("DATABASE_URL")
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
 }
+
 model Plot {
   id          Int       @id @default(autoincrement())
   slug        String    @unique
@@ -23,6 +27,7 @@ model Plot {
   updatedAt   DateTime  @updatedAt
   inquiries   Inquiry[]
 }
+
 model Inquiry {
   id        Int      @id @default(autoincrement())
   plotId    Int
